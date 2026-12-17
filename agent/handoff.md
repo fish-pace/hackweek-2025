@@ -24,8 +24,8 @@ Rolling session state for agents. Orientation, not a task list.
 The real organizers, per Eli: Holmes, Vandermeulen, Wilson, Hyde, McKibben,
 Richardson (in that order in `CITATION.cff`). The `team/` files tag more people
 "Organizer team" (Hospital, Robinson, Peake) — those labels are not the author
-list. Dale Robinson was a helper; Jon Peake possibly a helper; neither goes on the
-citation. Missing: ORCIDs for McKibben and Richardson; McKibben may use initials
+list. Dale Robinson was a helper; Jon Peake possibly a helper; Sunny Hospital was in
+the end neither organizer nor helper. None of them go on the citation. Missing: ORCIDs for McKibben and Richardson; McKibben may use initials
 "S. M." (GitHub `smmckibben`), unconfirmed.
 
 ## Design notes
