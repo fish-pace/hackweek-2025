@@ -11,7 +11,7 @@ parse:
   # https://jupyterbook.org/content/content-blocks.html#using-substitutions-in-links
   myst_substitutions:
     hackweek: "Fish-PACE Hackweek"
-    dates: "Oct 20 to 24, 2025"
+    dates: "Jan 26 to 30, 2026"
     github_org_url: "https://github.com/fish-pace"
     book_repo: "hackweek-2025"
     website_url: "https://fish-pace.github.io/hackweek-2025/"

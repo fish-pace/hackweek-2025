@@ -12,10 +12,10 @@ Rolling session state for agents. Orientation, not a task list.
 
 ## Things noticed, not acted on
 
-- `book/_config.yml` still says "Fish-PACE Hackweek 2025" and
-  `dates: "Oct 20 to 24, 2025"`, while `cookiecutter.yaml` has the event as
-  26–30 January 2026. The original October 2025 date may have been postponed;
-  ask Eli before changing either.
+- Event dates: Eli confirmed 26–30 January 2026 are correct (the book had a stale
+  "Oct 20 to 24, 2025"; fixed in `book/_config.yml` and the time-zone link in
+  `book/logistics.md`). The book title is still "Fish-PACE Hackweek 2025",
+  matching the repo name; left as is.
 - README's "New or updated tutorials" section is marked out of date; tutorials now
   come from `fish-pace/2025-tutorials` at build time (see `AGENTS.md`).
 
