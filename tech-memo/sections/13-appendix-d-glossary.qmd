@@ -1,0 +1,5 @@
+# Appendix D: Glossary
+
+::: {custom-style="Draft Note"}
+Chunk 2. Adapted from book/reference/glossary.md, trimmed to terms used in this report, plus ocean color terms (Rrs, Kd, hyperspectral, matchup).
+:::

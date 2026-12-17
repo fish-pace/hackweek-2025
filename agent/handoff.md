@@ -28,6 +28,13 @@ list. Dale Robinson was a helper; Jon Peake possibly a helper; Sunny Hospital wa
 the end neither organizer nor helper. None of them go on the citation. Missing: ORCIDs for McKibben and Richardson; McKibben may use initials
 "S. M." (GitHub `smmckibben`), unconfirmed.
 
+## Tech memo (started 2026-12-17, branch `tech-memo`)
+
+Turning the hackweek into a NOAA Tech Memo (proceedings, NMFS-F/SPO). Plan,
+decisions, SPO rules and the chunk list are in `docs/design/tech-memo.md`; the
+Quarto draft is `tech-memo/`. Chunk 0 (decisions, outline, skeleton that renders
+to .docx) is done; the gaps that need Eli's input are listed in the design note.
+
 ## Design notes
 
-`docs/design/` — none yet.
+- `docs/design/tech-memo.md` — tech memo plan, SPO requirements, toolchain.

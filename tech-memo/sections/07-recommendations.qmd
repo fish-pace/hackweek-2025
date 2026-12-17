@@ -1,0 +1,7 @@
+# Recommendations
+
+::: {custom-style="Draft Note"}
+Chunk 7. Numbered or bulleted recommendations for future Fish-PACE events and for NOAA Fisheries use of PACE data, as in the executive summary of NMFS-F/SPO-268. Needs Eli and Ryan.
+:::
+
+{{< pagebreak >}}

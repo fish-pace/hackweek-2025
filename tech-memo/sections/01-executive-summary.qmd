@@ -1,0 +1,7 @@
+# Executive Summary
+
+::: {custom-style="Draft Note"}
+Chunk 6, written after the lectures, tutorials and projects sections. One to two pages: what the hackweek was (dates, virtual, East and West cohorts), who took part (numbers, sectors, countries), the format (lectures, tutorials, team projects on a shared JupyterHub), what came out of it (13 projects), and the key recommendations, as in NMFS-F/SPO-268. SPO: for proceedings, the abstract summarizes the objectives and the recommendations. PACE was introduced by @Werdell_2019 (citation here only to exercise the bibliography; move it to the introduction).
+:::
+
+{{< pagebreak >}}

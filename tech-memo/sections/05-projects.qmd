@@ -1,0 +1,59 @@
+# Hackweek Projects
+
+::: {custom-style="Draft Note"}
+Chunk 5. Opening summary: how projects formed (brainstorm rotations and one-slide pitches on day 1, breakout rooms, mentors, daily check-ins, final presentations on day 5), and what the projects covered. Then one abstract per project (~250 words), drafted from each repository's README, slides and video, and checked by the team. Needs Eli: team members' affiliations; whether repos 2026-proj-harmful-algae, 2026-proj-pace-pnw-edna-phytoplankton and 2026-proj-hab-predict were projects that should appear here.
+:::
+
+## Seasonal Patterns in Water Quality in the Northern Gulf of California Revealed by PACE Hyperspectral Data
+
+José Andrés Vargas-Solano, Andrea Rebeca Lara Cera, and Maria Emilia Rechimont
+
+## Red Drum Habitat Associations with Ocean Color Observed by PACE
+
+Ron Vogel, Ted Chia, Jeniffer De Maligaya, Retno Septiani, and Ayeshmantha Andagala
+
+## Evaluating Hyperspectral Versus Multispectral Approaches for Mangrove Ecosystem Characterization Using PACE OCI Data, with the Niger Delta as a Case Study
+
+Janelle Levine, Michelle Fasona, Rose Coggins, and Shulhan Jihadi
+
+## Linking Ocean Color and Biogeochemical Drivers of Bottom-Water Hypoxia in the Gulf of Mexico Using PACE Data
+
+Josh Harringmeyer, Storm Heidinger, Ralf Riedel, Gianna Milton, Prem Kumar, Alireza Taheri Dehkordi, Krishna Mummadi, and Christian Schmachtenberger
+
+## Predicting Silver Hake Fishing Hotspots in the Northwest Atlantic Using PACE Hyperspectral Ocean Color
+
+Victoria Abunaw, Frederic Bonou, Leandro Machado Cruz, Mary Kate Munley, Punya Puthukulangara, Haley Synan, and Justine Whitaker
+
+## Whale Species Occurrence and Environmental Niche Occupation in the North Atlantic Inferred from PACE Products
+
+Ana Vaz, Liz Ferguson, and James King
+
+## Linking Phytoplankton Functional Types to Fish Functional Diversity Using PACE Data and Bottom Trawl Surveys
+
+Josefina Cuesta Núñez, Maité Barrena, Patrick Rizk, and Jonathan Peake (mentor)
+
+## Mapping Kelp Canopy "Color Types" with PACE OCI Hyperspectral Data Toward Scalable, High-Resolution Monitoring
+
+Tena Dhayalan, Annie Hansen, and Christina Asante
+
+## Regional and Taxonomic Variability in Phytoplankton Hyperspectral Signatures Observed by PACE
+
+Cassandra Pacheco, Sachithma Edirisinghe, Devon Winkler, Shelly Tomlinson, and Felix Jose
+
+## Integrating IFCB Autoclass Data with PACE Observations to Examine Phytoplankton Community Structure
+
+Christian Schmachtenberget, Amir Chegoonian, Carolina Mateos, Lindsay Yue, José Augusto Valencia, and Cara Wilson (mentor)
+
+## Distinguishing Hyperspectral Signatures of Marine Oil Spills Using PACE Data
+
+Santiago Reynoso, Jorge Silva, Danalie Azofeifa, Alfredo Terrazas, and Abdulmajid Sulaiman
+
+## Advancing Harmful Algal Bloom Prediction for the U.S. West Coast Using PACE Hyperspectral Information
+
+Deborah Kutner, Bikas Gupta, Dale Robinson, Keshav Dubedi, and Mathieu Richaud
+
+## PACE Hyperspectral Signatures from OCI, HARP2, and SPEXone Across Phytoplankton Taxonomic Groupings Using IFCB Data
+
+Al-Hasan Antu, Forough Naali, Yi Zhen, and Guangming Zheng
+
+{{< pagebreak >}}

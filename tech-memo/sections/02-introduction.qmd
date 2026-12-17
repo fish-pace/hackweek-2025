@@ -1,0 +1,27 @@
+# Introduction
+
+## Background
+
+::: {custom-style="Draft Note"}
+NASA's PACE mission (launched February 2024): OCI hyperspectral radiometer plus the HARP2 and SPEXone polarimeters. Why hyperspectral ocean color matters for fisheries and ecosystem applications (phytoplankton community composition, harmful algal blooms, light fields, habitat). The NOAA Fisheries and NASA partnership and earlier hackweeks (PACE Hackweek 2024 and 2025, OceanHackWeek). Sources: lectures by Werdell and Vandermeulen; hyper-fish-book; PACE applications pages.
+:::
+
+## Objectives
+
+::: {custom-style="Draft Note"}
+Needs Eli: the objectives as stated when the hackweek was announced.
+:::
+
+## Format and Participants
+
+::: {custom-style="Draft Note"}
+Virtual, January 26–30, 2026; two cohorts (East: 10 a.m.–1:30 p.m. ET project time; West: 2:30–5:30 p.m. PT) sharing lectures and tutorials in between; project brainstorm and pitch on day 1, daily check-ins (Rose, Bud, Thorn), mentor help desks, final presentations on day 5. Shared NMFS Openscapes JupyterHub (2i2c), Slack. Needs Eli: applicant and participant numbers, sectors, countries, career stage; selection process.
+:::
+
+## Structure of This Report
+
+::: {custom-style="Draft Note"}
+One paragraph pointing to the sections that follow and the appendices.
+:::
+
+{{< pagebreak >}}

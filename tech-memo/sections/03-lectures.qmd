@@ -1,0 +1,27 @@
+# Science Lectures
+
+::: {custom-style="Draft Note"}
+Chunk 4. Opening summary of the lecture series, then one summary per lecture (speaker, affiliation, a paragraph or two), from the slides and YouTube recordings linked in book/presentations/lectures.md. Note: the Hyperspectral Products lecture has slides but no recording. Welcome and wrap-up talks are covered in the introduction and conclusions, not here.
+:::
+
+## The PACE Mission
+
+Jeremy Werdell, NASA Goddard Space Flight Center
+
+## Hyperspectral Products for Fisheries Applications
+
+Ryan Vandermeulen, NOAA Fisheries
+
+## Harmful Algal Blooms and Hyperspectral Ocean Color Data
+
+Shelly Tomlinson and Sachi Mishra, NOAA National Centers for Coastal Ocean Science
+
+## Phytoplankton Community Composition from Ocean Color
+
+Sasha Kramer, Boston University
+
+## Optical Light Fields and Fish Behavior
+
+Christopher Haak, Urban Coast Institute, Monmouth University
+
+{{< pagebreak >}}

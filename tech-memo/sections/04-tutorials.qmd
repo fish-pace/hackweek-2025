@@ -1,0 +1,19 @@
+# Coding Tutorials
+
+::: {custom-style="Draft Note"}
+Chunk 3. Opening summary, then the computing setup, then one paragraph per tutorial (date, instructor, what it taught), in the style of the training-session descriptions in NMFS-F/SPO-256. Sources: book/presentations/tutorials.md and extras.md, book/schedule.yaml (instructors), notebooks in fish-pace/2025-tutorials, recordings. Supplemental (not presented) tutorials: Bio-Argo data, Bio-Argo matchups to PACE, OOI mooring data, a simple convolutional neural network.
+:::
+
+## Computing Environment
+
+::: {custom-style="Draft Note"}
+NMFS Openscapes JupyterHub run by 2i2c with a prebuilt Python environment; Colab as a free alternative; data access through NASA Earthdata and the earthaccess package; GitHub for collaboration.
+:::
+
+## Tutorial Descriptions
+
+::: {custom-style="Draft Note"}
+Presented: JupyterHub orientation; accessing PACE data with earthaccess; collaborating with Git and GitHub; remote sensing reflectance (Rrs); data matchups; accessing and visualizing MOANA data; optical water classification and clustering; light attenuation with Kd; PACE, Bio-Argo and machine learning.
+:::
+
+{{< pagebreak >}}

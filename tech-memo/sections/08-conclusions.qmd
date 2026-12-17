@@ -1,0 +1,7 @@
+# Concluding Remarks
+
+::: {custom-style="Draft Note"}
+Optional in SPO's outline. Short: closing of the hackweek (wrap-up session, Vandermeulen and Holmes) and next steps.
+:::
+
+{{< pagebreak >}}

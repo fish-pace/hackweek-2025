@@ -1,0 +1,7 @@
+# Appendix A: Organizers, Lecturers, and Mentors
+
+::: {custom-style="Draft Note"}
+Organizing committee (the six editors) with affiliations and roles; lecturers; mentors and helpers (Dale Robinson, Jon Peake possibly — confirm with Eli). Sources: team/*.yaml, CITATION.cff, agent/handoff.md.
+:::
+
+{{< pagebreak >}}

@@ -1,0 +1,7 @@
+# Outcomes, Observations, and Challenges
+
+::: {custom-style="Draft Note"}
+Chunk 7. Sources: wrap-up slides and recording, daily check-ins, any survey, Eli and Ryan. Candidate subsections (each needs at least two, or none): what worked (virtual two-cohort format, shared hub, mentors); technical challenges (data volume, PACE file formats, matchups); learning outcomes; products (13 project repositories, recorded lectures and tutorials, reusable notebooks).
+:::
+
+{{< pagebreak >}}

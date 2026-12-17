@@ -1,0 +1,6 @@
+# Literature Cited
+
+::: {#refs}
+:::
+
+{{< pagebreak >}}

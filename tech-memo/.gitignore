@@ -1,0 +1,6 @@
+_output/
+*.src.docx
+~$*.docx
+
+/.quarto/
+**/*.quarto_ipynb

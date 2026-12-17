@@ -1,0 +1,20 @@
+# Renders the tech memo to Word for SPO. Build: `quarto render` in this folder.
+# See docs/design/tech-memo.md for why the title page and contents are hand-built.
+project:
+  type: default
+  output-dir: _output
+  render:
+    - fish-pace-tech-memo.qmd
+
+format:
+  docx:
+    reference-doc: reference.docx
+    toc: false            # contents is a raw Word TOC field placed after the title pages
+    number-sections: false
+    fig-cap-location: bottom
+    tbl-cap-location: top
+
+bibliography: references.bib
+csl: fishery-bulletin.csl
+link-citations: false
+lang: en-US

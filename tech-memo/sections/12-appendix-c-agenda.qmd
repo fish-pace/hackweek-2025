@@ -1,0 +1,7 @@
+# Appendix C: Agenda
+
+::: {custom-style="Draft Note"}
+Chunk 2. Built from book/schedule.yaml, one table per day, times in both Eastern and Pacific time.
+:::
+
+{{< pagebreak >}}

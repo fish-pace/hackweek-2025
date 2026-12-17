@@ -25,6 +25,13 @@ Tutorials are **not** stored here: at build time the workflows copy
 tutorial content belong in that repo. `book/presentations/hackweek/` holds a few
 executed notebooks committed directly.
 
+## Tech memo (in progress)
+
+`tech-memo/` is a Quarto draft of the hackweek proceedings as a NOAA Technical
+Memorandum (NMFS-F/SPO), rendered to Word. Plan, SPO requirements and work
+chunks: `docs/design/tech-memo.md`; build steps: `tech-memo/README.md`. It is
+not part of the website build.
+
 ## Building
 
 - `scripts/build_resources.sh` does the full build (team yaml → cookiecutter json →
