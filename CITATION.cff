@@ -17,6 +17,9 @@ authors:
     given-names: Ryan
     affiliation: "NOAA Fisheries"
     orcid: "https://orcid.org/0000-0001-5886-8142"
+  - family-names: McKibben
+    given-names: Morgaine
+    affiliation: "NASA Goddard Space Flight Center"
 repository-code: "https://github.com/fish-pace/hackweek-2025"
 url: "https://fish-pace.github.io/hackweek-2025/"
 license: MIT

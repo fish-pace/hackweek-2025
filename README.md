@@ -58,5 +58,5 @@ Citation metadata is in [`CITATION.cff`](CITATION.cff). GitHub's **"Cite this
 repository"** button (top right of the repository page) will render it as BibTeX or
 APA for you.
 
-> Holmes, E.E. and Vandermeulen, R. (2026). *Fish-PACE Hackweek 2025*. fish-pace/hackweek-2025.
+> Holmes, E.E., Vandermeulen, R. and McKibben, M. (2026). *Fish-PACE Hackweek 2025*. fish-pace/hackweek-2025.
 > https://fish-pace.github.io/hackweek-2025/
