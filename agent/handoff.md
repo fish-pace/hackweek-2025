@@ -19,6 +19,14 @@ Rolling session state for agents. Orientation, not a task list.
 - README's "New or updated tutorials" section is marked out of date; tutorials now
   come from `fish-pace/2025-tutorials` at build time (see `AGENTS.md`).
 
+## Citation authors
+
+The real organizers, per Eli: Holmes, Vandermeulen, Wilson, Hyde, McKibben,
+Richardson (in that order in `CITATION.cff`). The `team/` files tag more people
+"Organizer team" (Hospital, Robinson, Peake) — those labels are not the author
+list. Missing: ORCIDs for McKibben and Richardson; McKibben may use initials
+"S. M." (GitHub `smmckibben`), unconfirmed.
+
 ## Design notes
 
 `docs/design/` — none yet.
