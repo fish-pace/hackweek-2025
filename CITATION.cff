@@ -13,6 +13,10 @@ authors:
     email: eli.holmes@noaa.gov
     affiliation: "Northwest Fisheries Science Center, NOAA Fisheries"
     orcid: "https://orcid.org/0000-0001-9128-8393"
+  - family-names: Vandermeulen
+    given-names: Ryan
+    affiliation: "NOAA Fisheries"
+    orcid: "https://orcid.org/0000-0001-5886-8142"
 repository-code: "https://github.com/fish-pace/hackweek-2025"
 url: "https://fish-pace.github.io/hackweek-2025/"
 license: MIT
