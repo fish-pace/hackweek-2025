@@ -1,0 +1,25 @@
+# Citation File Format — https://citation-file-format.github.io/
+# Validate with: pip install cffconvert && cffconvert --validate
+# No version or date-released: the site is not released in versions. Add them
+# (and a doi line) only if a Zenodo release is minted.
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Fish-PACE Hackweek 2025"
+abstract: "Website and Jupyter Book for the Fish-PACE Hackweek (26-30 January 2026, virtual): lectures, tutorials and team projects on using NASA PACE hyperspectral ocean color data for fisheries and ocean ecosystem applications."
+type: software
+authors:
+  - family-names: Holmes
+    given-names: Elizabeth Eli
+    email: eli.holmes@noaa.gov
+    affiliation: "Northwest Fisheries Science Center, NOAA Fisheries"
+    orcid: "https://orcid.org/0000-0001-9128-8393"
+repository-code: "https://github.com/fish-pace/hackweek-2025"
+url: "https://fish-pace.github.io/hackweek-2025/"
+license: MIT
+keywords:
+  - PACE
+  - hyperspectral
+  - ocean color
+  - fisheries
+  - hackweek
+  - Jupyter Book

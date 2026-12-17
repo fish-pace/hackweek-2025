@@ -46,3 +46,17 @@ OR
 This is a clone of the eScience template repository designed to streamline creating two linked websites for a [UW eScience Hackweek](https://uwhackweek.github.io/hackweeks-as-a-service/intro.html).
 
 Please see the [eScience repository template](https://github.com/uwhackweek/jupyterbook-template) for usage, contributors and citation information.
+
+## Reuse and citation
+
+This work is released under the [MIT License](LICENSE), inherited from the UW
+eScience hackweek template it is built on. You are free to use, copy, modify, and
+redistribute it, including commercially. If you use it in published work, please
+cite it.
+
+Citation metadata is in [`CITATION.cff`](CITATION.cff). GitHub's **"Cite this
+repository"** button (top right of the repository page) will render it as BibTeX or
+APA for you.
+
+> Holmes, E.E. (2026). *Fish-PACE Hackweek 2025*. fish-pace/hackweek-2025.
+> https://fish-pace.github.io/hackweek-2025/
