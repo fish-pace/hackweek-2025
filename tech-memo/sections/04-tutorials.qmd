@@ -1,19 +1,57 @@
 # Coding Tutorials
 
 ::: {custom-style="Draft Note"}
-Chunk 3. Opening summary, then the computing setup, then one paragraph per tutorial (date, instructor, what it taught), in the style of the training-session descriptions in NMFS-F/SPO-256. Sources: book/presentations/tutorials.md and extras.md, book/schedule.yaml (instructors), notebooks in fish-pace/2025-tutorials, recordings. Supplemental (not presented) tutorials: Bio-Argo data, Bio-Argo matchups to PACE, OOI mooring data, a simple convolutional neural network.
+Chunk 3. Opening summary of the tutorial program (who prepared it, how it was taught live and recorded, where the notebooks live: fish-pace/2025-tutorials, runnable on the JupyterHub or Colab). Then the computing environment, then one condensed chapter per tutorial: the notebook's explanatory prose lightly edited, key code excerpts, 1–3 figures from the saved outputs, authors, and a link to the full notebook. Batches: (a) Rrs, MOANA, water classification, Kd; (b) earthaccess, matchups, BRT/Bio-Argo; (c) the four supplemental tutorials.
 :::
 
 ## Computing Environment
 
 ::: {custom-style="Draft Note"}
-NMFS Openscapes JupyterHub run by 2i2c with a prebuilt Python environment; Colab as a free alternative; data access through NASA Earthdata and the earthaccess package; GitHub for collaboration.
+NMFS Openscapes JupyterHub run by 2i2c with a prebuilt Python environment; Colab as a free alternative; data access through NASA Earthdata and the earthaccess package. Brief descriptions of the two sessions with no notebook chapter: JupyterHub orientation and collaborating with Git and GitHub (both Holmes).
 :::
 
-## Tutorial Descriptions
+## Accessing PACE Data with earthaccess
 
-::: {custom-style="Draft Note"}
-Presented: JupyterHub orientation; accessing PACE data with earthaccess; collaborating with Git and GitHub; remote sensing reflectance (Rrs); data matchups; accessing and visualizing MOANA data; optical water classification and clustering; light attenuation with Kd; PACE, Bio-Argo and machine learning.
-:::
+Elizabeth Eli Holmes
+
+## Remote Sensing Reflectance
+
+Ryan Vandermeulen
+
+## Data Matchups
+
+Ryan Vandermeulen and Elizabeth Eli Holmes
+
+## Accessing and Visualizing MOANA Data
+
+Ryan Vandermeulen and Elizabeth Eli Holmes
+
+## Optical Water Classification and Clustering
+
+Ryan Vandermeulen
+
+## Exploring Light Attenuation with Kd
+
+Ryan Vandermeulen
+
+## PACE, Bio-Argo, and Machine Learning
+
+Elizabeth Eli Holmes
+
+## Supplemental Tutorial: Bio-Argo Data
+
+Elizabeth Eli Holmes
+
+## Supplemental Tutorial: Bio-Argo Matchups to PACE
+
+Elizabeth Eli Holmes
+
+## Supplemental Tutorial: OOI Mooring Data
+
+Elizabeth Eli Holmes
+
+## Supplemental Tutorial: A Simple Convolutional Neural Network
+
+Elizabeth Eli Holmes
 
 {{< pagebreak >}}

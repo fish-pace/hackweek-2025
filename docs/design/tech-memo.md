@@ -19,6 +19,47 @@ Plan and decisions for turning the hackweek material into a NOAA Tech Memo
 - **Project abstracts:** drafted by the agent from each project's repo README,
   slides and video; the teams check them before submission (Eli contacts them).
 
+## Decisions (Eli, 2026-12-18)
+
+- **Host line:** "Hosted by NOAA Fisheries" (not NASA as well).
+- **Front matter:** the SPO tech memo team adds the cover, seal and emblem,
+  leadership page, recommended citation and disclaimer. The draft has only a
+  plain title page (title, host, dates, editors), then contents, acronyms,
+  acknowledgments and the executive summary.
+- **Working title** accepted: *Proceedings of the Fish-PACE Hackweek: Using NASA
+  PACE Hyperspectral Ocean Color Data for Fisheries and Ocean Ecosystem
+  Applications*.
+- **Eli's name** in the memo: Elizabeth Eli Holmes.
+- **Acronyms:** MOANA = Multi-Ordination ANAlysis; SPEXone = Spectro-polarimeter
+  for Planetary Exploration one.
+- **The tutorials go in the memo as condensed chapters**, not one-paragraph
+  descriptions. They are content Eli and Ryan wrote, and the most reusable part
+  of the hackweek. Each chapter: the notebook's explanatory prose, lightly
+  edited; key code excerpts; 1–3 figures from the saved notebook outputs; the
+  authors; a link to the full notebook. Roughly 4–8 pages each.
+- **Which tutorials:** the 7 presented notebook tutorials plus the 4
+  supplemental ones (below). JupyterHub orientation and Git/GitHub stay as short
+  descriptions in the computing-environment section. Notebooks in the repo but
+  not on the website (`earthdata_search`, `shapefiles`, `spexone`, `BRT_2D`)
+  are left out.
+
+| Tutorial | Notebook (fish-pace/2025-tutorials) | Authors |
+|---|---|---|
+| Accessing PACE data via earthaccess | `pace_earthdata_access.ipynb` | Holmes |
+| Remote sensing reflectance (Rrs) | `vizualization_rrs.ipynb` | Vandermeulen |
+| Data matchups | `matchups.ipynb` | Vandermeulen, Holmes |
+| Accessing and visualizing MOANA data | `vizualization_moana.ipynb` | Vandermeulen, Holmes |
+| Optical water classification and clustering | `water_classification.ipynb` | Vandermeulen |
+| Light attenuation with Kd | `kd_vizualization.ipynb` | Vandermeulen |
+| PACE, Bio-Argo and machine learning | `BRT_Argo_CHLA.ipynb` | Holmes |
+| Bio-Argo data (supplemental) | `argopy.ipynb` | Holmes |
+| Bio-Argo matchups to PACE (supplemental) | `argo-matchups.ipynb` | Holmes |
+| OOI mooring data (supplemental) | `ooi.ipynb` | Holmes |
+| Simple machine learning: CNN (supplemental) | `CNN_2D.ipynb` | Holmes |
+
+Authors are as stated in each notebook's header. The notebooks have their
+outputs saved, so figures can be taken from them without rerunning.
+
 ## What SPO requires
 
 Sources: [Editing and Style Guidelines for the NOAA Technical
@@ -76,9 +117,9 @@ both linked from <https://spo.nmfs.noaa.gov/tech-memos>.
 
 ## Outline
 
-Front matter (unnumbered headings, roman pages): title page; citation,
-availability and disclaimer; title page with leadership; contents; acronyms;
-acknowledgments; executive summary (with key outcomes and recommendations).
+Front matter (unnumbered headings, roman pages): plain title page (SPO adds
+cover, leadership page and citation); contents; acronyms; acknowledgments;
+executive summary (with key outcomes and recommendations).
 
 Body:
 
@@ -87,8 +128,11 @@ Body:
    participants), structure of the report.
 2. Science lectures — summary, then one summary per lecture (speaker,
    affiliation). Six lectures; this replaces "keynote abstracts".
-3. Coding tutorials — summary, computing infrastructure, then one description
-   per tutorial (instructor) in the style of SPO-256's training sessions.
+3. Coding tutorials — summary; computing environment (JupyterHub, Colab,
+   earthaccess, Git and GitHub, with the orientation and Git sessions described
+   briefly); then 11 condensed tutorial chapters (see the table above), each a
+   second-level heading so it shows in the contents. This is the largest
+   section of the memo.
 4. Hackweek projects — how projects formed (brainstorm, pitch, teams,
    check-ins, final presentations), then 13 project abstracts with team members.
 5. Outcomes, observations, and challenges.
@@ -107,14 +151,21 @@ because the projects are the hackweek's main output.
 1. Source inventory — table of every source per section; flag gaps.
 2. Appendices C and D — agenda from `book/schedule.yaml`, glossary from
    `book/reference/glossary.md`. Mechanical; exercises the pipeline.
-3. Coding tutorials section.
+3. Tutorial chapters — in three batches: (a) Ryan's four (Rrs, MOANA, water
+   classification, Kd); (b) earthaccess, matchups, BRT/Bio-Argo; (c) the four
+   supplemental ones. First a small script that pulls the PNG outputs out of
+   the notebooks into `tech-memo/figures/`. Chapters go to Eli and Ryan to
+   check.
 4. Lecture summaries (slides, recordings).
 5. Project abstracts — 13 × ~250 words, in 2–3 batches. Thin sources:
    `hab-prediction-west` (94-word README) and `oil-spills` (160 words, no
    slides) need slides or video.
 6. Executive summary, abstract, introduction — written after 3–5.
 7. Outcomes, challenges, recommendations — wrap-up slides, check-ins, Eli.
-8. Figures (2–3; grayscale-safe, alt text).
+8. Figures — 2–3 for the front sections, plus a check of all tutorial figures:
+   alt text on each, and readable in grayscale (maps with color gradations are
+   allowed; colored line plots such as spectra may need line styles or a
+   grayscale-safe palette, and the Managing Editor decides).
 9. Production — literature cited, style pass, Word section breaks and roman
    page numbers, accessibility check, RPTS, technical edit, SPO.
 
@@ -131,15 +182,15 @@ because the projects are the hackweek's main output.
 - Status of three repos not on the projects list:
   `2026-proj-harmful-algae`, `2026-proj-pace-pnw-edna-phytoplankton`,
   `2026-proj-hab-predict`.
-- ORCIDs for McKibben and Richardson; McKibben's initials for the citation.
+- ORCIDs for McKibben and Richardson.
 
 ## Toolchain notes
 
 - `tech-memo/scripts/make_reference_docx.py` builds `reference.docx` from
   pandoc's default: Times New Roman body, Cambria headings (as in SPO-256 and
   SPO-268), all text black, plus the custom styles the draft uses.
-- The title page and verso are written by hand in the `.qmd` rather than from
-  Quarto title metadata, so the contents list can sit after them; the contents
+- The title page is written by hand in the `.qmd` rather than from Quarto
+  title metadata, so the contents list can sit after it; the contents
   is a raw Word TOC field that Word fills in when it opens the file (answer
   "Yes" to update fields).
 - Gaps in the draft are marked with `::: {custom-style="Draft Note"}`. Before

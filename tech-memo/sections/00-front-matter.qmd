@@ -1,90 +1,23 @@
 <!--
-Front matter, in the order of SPO's Front Matter Template
-(https://spo.nmfs.noaa.gov/sites/default/files/TMFrontMatterTemplateFormattingNotes.docx):
-cover; title page with Commerce/NOAA/NMFS leadership; citation and availability (p. ii);
-contents (p. iii); acronyms; acknowledgments; executive summary.
-Leadership names are from NMFS-F/SPO-268 (October 2026); recheck at submission.
-Roman page numbering needs Word section breaks: done by hand at production (chunk 9).
+Front matter. The SPO tech memo team adds the cover, Commerce seal, NOAA
+emblem, leadership page, recommended citation and disclaimer (Eli,
+2026-12-18), so this draft starts with a plain title page, then contents,
+acronyms and acknowledgments; the executive summary follows.
 -->
 
-::: {custom-style="Draft Note"}
-Working title, host line and name forms for the editors are proposals; confirm before RPTS. SPO assigns the memo number (###) and the page count; the DOI comes with publication.
-:::
-
 ::: {custom-style="Title Page Title"}
 Proceedings of the Fish-PACE Hackweek: Using NASA PACE Hyperspectral Ocean Color Data for Fisheries and Ocean Ecosystem Applications
 :::
 
 ::: {custom-style="Centered"}
-Hosted by NOAA Fisheries and NASA Goddard Space Flight Center
+Hosted by NOAA Fisheries
 
 Virtual \| January 26–30, 2026
-:::
 
 &nbsp;
 
-::: {custom-style="Centered"}
-Edited by Eli Holmes, Ryan Vandermeulen, Cara Wilson, Kim Hyde, Morgaine McKibben, and Madison Richardson
+Edited by Elizabeth Eli Holmes, Ryan Vandermeulen, Cara Wilson, Kim Hyde, Morgaine McKibben, and Madison Richardson
 :::
-
-&nbsp;
-
-::: {custom-style="Centered"}
-![](images/doc-logo.jpeg){width="1.1in" fig-alt="U.S. Department of Commerce seal"}
-
-U.S. Department of Commerce
-
-National Oceanic and Atmospheric Administration
-
-National Marine Fisheries Service
-
-&nbsp;
-
-NOAA Technical Memorandum NMFS-F/SPO-###
-
-[Month] [Year]
-:::
-
-{{< pagebreak >}}
-
-::: {custom-style="Title Page Title"}
-Proceedings of the Fish-PACE Hackweek: Using NASA PACE Hyperspectral Ocean Color Data for Fisheries and Ocean Ecosystem Applications
-:::
-
-::: {custom-style="Centered"}
-Edited by Eli Holmes, Ryan Vandermeulen, Cara Wilson, Kim Hyde, Morgaine McKibben, and Madison Richardson
-
-&nbsp;
-
-NOAA Technical Memorandum NMFS-F/SPO-###
-
-[Month] [Year]
-
-&nbsp;
-
-![](images/noaa-logo.png){width="0.65in" fig-alt="NOAA emblem"}
-
-U.S. Department of Commerce\
-Howard Lutnick, Secretary of Commerce
-
-National Oceanic and Atmospheric Administration\
-Neil Jacobs, Undersecretary of Commerce for Oceans and Atmosphere and NOAA Administrator
-
-National Marine Fisheries Service\
-Eugenio Piñeiro Soler, Assistant Administrator for Fisheries
-:::
-
-{{< pagebreak >}}
-
-**Recommended citation:**
-
-Holmes, E. E., R. Vandermeulen, C. Wilson, K. Hyde, M. McKibben, and M. Richardson (Editors). [Year]. Proceedings of the Fish-PACE Hackweek: using NASA PACE hyperspectral ocean color data for fisheries and ocean ecosystem applications. U.S. Dep. Commer., NOAA Tech. Memo. NMFS-F/SPO-###, ## p.
-
-**Copies of this report may be obtained online at:**
-
-<https://spo.nmfs.noaa.gov/tech-memos>
-
-The mention of trade names or commercial companies is for identification purposes only and does not imply endorsement by the National Marine Fisheries Service, NOAA.
 
 {{< pagebreak >}}
 
@@ -101,7 +34,7 @@ Contents
 # Acronyms
 
 ::: {custom-style="Draft Note"}
-Starter list; the MOANA and SPEXone expansions still need checking against NASA sources. Complete at the style pass (chunk 9): every acronym used in the text, and each one also spelled out at first use in the text.
+Starter list. Complete at the style pass (chunk 9): every acronym used in the text, and each one also spelled out at first use in the text.
 :::
 
 | Acronym | Meaning |
@@ -110,7 +43,7 @@ Starter list; the MOANA and SPEXone expansions still need checking against NASA 
 | HAB | harmful algal bloom |
 | HARP2 | Hyper-Angular Rainbow Polarimeter 2 |
 | IFCB | Imaging FlowCytobot |
-| MOANA | Multi-Ordination ANAlysis (PACE phytoplankton community product) |
+| MOANA | Multi-Ordination ANAlysis |
 | NASA | National Aeronautics and Space Administration |
 | NMFS | National Marine Fisheries Service |
 | NOAA | National Oceanic and Atmospheric Administration |

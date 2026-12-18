@@ -16,13 +16,11 @@ Open the `.docx` in Word and update fields to fill the table of contents.
 ## Layout
 
 - `fish-pace-tech-memo.qmd` — main file; includes `sections/*.qmd` in order.
-- `sections/00-front-matter.qmd` — cover, title page, citation page, contents,
-  acronyms, acknowledgments (SPO front matter template order).
+- `sections/00-front-matter.qmd` — title page, contents,
+  acronyms, acknowledgments (SPO adds the cover, logos and citation page).
 - `reference.docx` — Word styles (built by `scripts/make_reference_docx.py`).
 - `references.bib`, `fishery-bulletin.csl` — bibliography; the CSL is modified
   to match SPO's citation examples (see the note at its top).
-- `images/` — the Commerce seal and NOAA emblem from SPO's front matter
-  template.
 
 Gaps are marked with Word style **Draft Note**. SPO returns any draft with
 placeholders, so `grep -rn 'Draft Note' sections/` must be empty before RPTS.
