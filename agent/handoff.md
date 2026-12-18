@@ -32,9 +32,12 @@ the end neither organizer nor helper. None of them go on the citation. Missing: 
 
 Turning the hackweek into a NOAA Tech Memo (proceedings, NMFS-F/SPO). Plan,
 decisions, SPO rules and the chunk list are in `docs/design/tech-memo.md`; the
-Quarto draft is `tech-memo/`. Chunk 0 (decisions, outline, skeleton that renders
-to .docx) is done; the gaps that need Eli's input are listed in the design note.
+Quarto draft is `tech-memo/`. Chunks 0 (decisions, skeleton that renders to .docx)
+and 1 (source inventory, `docs/design/tech-memo-sources.md`) are done. Drive
+slides cannot be downloaded by an agent; captions need a tool or Eli. Gaps that
+need Eli are listed in both notes.
 
 ## Design notes
 
 - `docs/design/tech-memo.md` — tech memo plan, SPO requirements, toolchain.
+- `docs/design/tech-memo-sources.md` — where each memo section's material is, and gaps.

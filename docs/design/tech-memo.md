@@ -148,7 +148,9 @@ because the projects are the hackweek's main output.
 ## Work chunks
 
 0. Decisions, outline, skeleton that renders (this note; `tech-memo/`).
+   **Done 2026-12-17.**
 1. Source inventory — table of every source per section; flag gaps.
+   **Done 2026-12-18: `docs/design/tech-memo-sources.md`.**
 2. Appendices C and D — agenda from `book/schedule.yaml`, glossary from
    `book/reference/glossary.md`. Mechanical; exercises the pipeline.
 3. Tutorial chapters — in three batches: (a) Ryan's four (Rrs, MOANA, water
